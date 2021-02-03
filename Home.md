@@ -13,4 +13,8 @@ LOGO: Ég fann mynd á netinu og setti hana í Gimp forritið og eyddi út öllu
 KORT: gerði ferhyrning og mældi hann, svo tók ég hornin af. Litaði allt eftir lita kóða (svart, rautt)
 
 Myndir: 
+
+
 ![https://github.com/ulfurhrafn/vesm1ulfur/blob/main/ArduinoUlfur.svg](https://cdn.discordapp.com/attachments/434334194370609162/806605908909490196/ArduinoUlfur.png)
+
+![](https://cdn.discordapp.com/attachments/434334194370609162/806607358473928754/ulfur.h-kort.png)
