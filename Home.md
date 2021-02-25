@@ -15,6 +15,6 @@ KORT: gerði ferhyrning og mældi hann, svo tók ég hornin af. Litaði allt eft
 Myndir: 
 
 
-![https://github.com/ulfurhrafn/vesm1ulfur/blob/main/ArduinoUlfur.svg](https://cdn.discordapp.com/attachments/434334194370609162/806605908909490196/ArduinoUlfur.png)
+![arduino](https://raw.githubusercontent.com/ulfurhrafn/vesm1ulfur/a5bee01e19cbc7aa3e293689943b2a7a715b0029/ArduinoUlfur.svg)
 
-![](https://cdn.discordapp.com/attachments/434334194370609162/806607358473928754/ulfur.h-kort.png)
+![Kort](https://raw.githubusercontent.com/ulfurhrafn/vesm1ulfur/a5bee01e19cbc7aa3e293689943b2a7a715b0029/ulfur.h-kort.svg)
